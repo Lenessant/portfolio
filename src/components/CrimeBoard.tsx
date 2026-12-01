@@ -105,6 +105,20 @@ const PROJECTS: Project[] = [
     rotate: -4,
     flyIn: false,
   },
+  {
+    id: 7,
+    name: "Creative Portfolio",
+    status: "Active",
+    category: "Creative Development",
+    desc: "A creative portfolio website built to showcase visual work, ideas, and projects through a distinctive, expressive digital experience.",
+    stack: ["Creative Development", "UI/UX Design", "Portfolio"],
+    image: "/pictures/creative-portfolio.png",
+    x: 72,
+    y: 22,
+    rotate: -3,
+    flyIn: false,
+    liveUrl: "https://by-rolly.vercel.app/",
+  },
 ];
 
 function droopyPath(x1: number, y1: number, x2: number, y2: number): string {
